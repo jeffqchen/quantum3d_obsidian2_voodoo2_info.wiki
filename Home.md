@@ -1,4 +1,4 @@
-# Quantum3D Obsidian2 Voodoo2 Info
+# Home
 
 ![banner](https://github.com/user-attachments/assets/d74ee309-6c4d-424b-a43d-e56f6b68d14a)
 
