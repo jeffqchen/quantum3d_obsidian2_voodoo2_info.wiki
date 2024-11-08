@@ -11,4 +11,4 @@ I have designed the following mods for this card.
 
 # Mods
 
-Solder on 2MB of EDO RAM chips to the FBI on the back of the card to make it a 12MB Voodoo2.
+- Add 2MB of EDO RAM chips to the FBI chip
