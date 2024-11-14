@@ -14,3 +14,4 @@ I have designed the following mods for this card.
 # Mods
 
 - Add 2MB of EDO RAM chips to the FBI chip
+- Restore image brightness
