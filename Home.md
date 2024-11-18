@@ -10,6 +10,7 @@ I have designed the following mods for this card.
 - VGA Input Board
 - U21 Xilinx CPLD Replacement
 - SLI Bridge. Both rigid & ribbon type
+- 3D Printed Armor Set
 
 # Mods
 
